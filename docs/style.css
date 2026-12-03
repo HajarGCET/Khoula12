@@ -160,3 +160,7 @@ footer{border-top:1px solid #a78bfa4d}
 :root[data-theme=soft] .required,:root[data-theme=soft] .error{color:#8c2534}
 :root[data-theme=soft] .error{background:#fce8e9}
 :root[data-theme=soft] .line,:root[data-theme=soft] .qty-row,:root[data-theme=soft] .total{border-color:#c5b39d}
+
+.footer-content{flex-wrap:wrap;column-gap:16px;row-gap:8px;padding-block:15px}
+.public-contact{display:inline-flex;flex-wrap:wrap;gap:4px 8px;overflow-wrap:anywhere}
+.public-contact bdi{text-decoration:underline;text-underline-offset:3px}
