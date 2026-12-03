@@ -32,7 +32,7 @@ On an existing project with migrations already recorded, first add this migratio
 
 The function uses Supabase's built-in server-side `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`. Only the checkout endpoint accepts guest requests. It validates the form, checks receipt size and signature, recalculates the OMR totals, and stores the order and item rows in one database transaction after any required receipt has uploaded. A retry with the same reference and content returns the original reference. An interrupted database save may leave a staged private receipt for reuse on retry.
 
-In `docs/config.js`, replace the empty string with the deployed public endpoint URL:
+In `docs/order.html`, set the checkout endpoint in the inline script in the page header:
 
 ```js
 window.BOOK_ORDER_ENDPOINT = 'https://PROJECT_REF.supabase.co/functions/v1/book-checkout';
