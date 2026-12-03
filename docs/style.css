@@ -3,3 +3,15 @@
 @media(max-width:960px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{min-height:460px}.hero-copy{padding:45px 0}.desktop-break{display:none}}
 @media(max-width:640px){.wrap{width:calc(100% - 28px)}.bar{min-height:62px;gap:6px}.brand{font-size:1.05rem;gap:5px}.brand-icon{width:25px;height:25px}nav{gap:2px}nav a{font-size:.92rem;padding:9px 7px}.hero-grid,.showcase,.products,.checkout-grid{grid-template-columns:1fr}.hero-grid{min-height:0}.hero-copy{padding:36px 0 12px}.hero p{margin:14px 0 20px}.hero-art{height:290px}.hero-art img{object-fit:contain}.collection{padding-block:30px 44px}.cover-panel{min-height:252px}.cover-panel div{padding:17px}.paper{padding:17px}.fields,.payments{grid-template-columns:1fr}.order-hero{padding:30px 0}.order-form{padding-top:16px}.product-visual{height:272px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+.language-switch{display:flex;align-items:center;gap:2px;direction:ltr;flex-shrink:0;border:1px solid #ffffff30;border-radius:10px;padding:2px 4px;color:#b9cbd8}
+.language-switch button{min-height:44px;padding:4px 9px;border:0;border-radius:7px;background:transparent;color:#fff;font-weight:700}
+.language-switch button[aria-pressed=true]{background:#ffffff16;color:var(--mint)}
+:root[lang=en] .hero h1{font-size:clamp(2.35rem,4.5vw,4.3rem)}
+:root[lang=en] .order-hero{background-image:linear-gradient(270deg,#081726c9,#081726f0 75%),url(assets/knights.jpg),url(assets/walls.jpg)}
+@media(max-width:640px){.bar{flex-wrap:wrap;padding-block:5px;column-gap:8px;row-gap:0}.bar nav{order:1;width:100%}.language-switch button{padding-inline:7px}}
+.receipt-picker{position:relative;display:flex;align-items:center;gap:10px;margin-block:6px;font-weight:500}
+.receipt-picker .outline{display:inline-flex;align-items:center;flex-shrink:0}
+.receipt-picker bdi{overflow-wrap:anywhere}
+.transfer .receipt-picker input[type=file]{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+.receipt-picker:focus-within .outline{outline:3px solid #168c82;outline-offset:3px}
