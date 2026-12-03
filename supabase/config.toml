@@ -1,0 +1,4 @@
+project_id = "atlob-kitabak"
+
+[functions.book-checkout]
+verify_jwt = false
