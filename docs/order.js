@@ -72,6 +72,7 @@ for (const product of products) {
   const card = document.createElement('article');
   card.className = 'product';
   card.innerHTML = `
+    <span class="selection-mark" aria-hidden="true">✓</span>
     <div class="product-visual ${product.id}">${product.covers.map(id => `<img src="assets/${id}.jpg" alt="غلاف كتاب ${products.find(p => p.id === id).title}">`).join('')}</div>
     <div class="product-body">
       <h2>${product.title}</h2><p>${product.description}</p>
