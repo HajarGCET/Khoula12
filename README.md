@@ -2,6 +2,12 @@
 
 This package preserves the two Arabic storefront pages, the original covers, and the Omani reader. GitHub Pages serves the files in `docs/`. Orders go to the Supabase `book-checkout` Edge Function. Staff use the private Supabase Dashboard.
 
+## Live deployment
+
+- [Welcome](https://hajargcet.github.io/Khoula12/)
+- [Order page](https://hajargcet.github.io/Khoula12/order.html)
+- [Private Supabase dashboard](https://supabase.com/dashboard/project/ltvcldlbjfufpbmdjktw)
+
 ## 1. Identify the two accounts
 
 - Reuse the GitHub repository for the bookstore. If none exists, create a public repository called `atlob-kitabak` in the intended owner account after authorization. Keep the source and migration files in this repository. The Pages source will be only `docs/`.
