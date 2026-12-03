@@ -78,3 +78,85 @@ footer{border-top:1px solid #a78bfa4d}
   .hero-grid{gap:16px;padding-block-end:24px}
   .hero-art{width:100%;max-width:540px;justify-self:center;border-radius:18px}
 }
+
+/* Header preferences */
+.header-preferences{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.theme-switch{direction:inherit}
+.theme-switch button{white-space:nowrap}
+.theme-switch button[aria-pressed=true]{background:#43e7f520;box-shadow:inset 0 0 0 1px var(--cyan)}
+@media(max-width:850px){
+  .bar{flex-wrap:wrap;justify-content:flex-start;column-gap:12px;row-gap:4px;padding-block:8px}
+  .bar nav{order:0;width:auto;margin-inline-start:auto}
+  .header-preferences{order:1;width:100%}
+  .header-preferences button{padding-inline:8px}
+}
+
+/* Neon */
+:root[data-theme=neon]{
+  --navy:#070d1f;
+  --cyan:#00e5ff;
+  --violet:#a855f7;
+  --panel:#111a31;
+  --field:#0b132a;
+  --gold:#ffd24a;
+}
+:root[data-theme=neon] .hero{
+  background:radial-gradient(ellipse at var(--light-position) 48%,#00e5ff32,transparent 54%),
+    radial-gradient(ellipse at 54% 24%,#a855f744,transparent 61%),var(--navy);
+}
+:root[data-theme=neon] .hero-art{border-color:#00e5ff82;box-shadow:0 0 35px #a855f74d,0 0 20px #00e5ff3b}
+:root[data-theme=neon] .hero-art::before{background:radial-gradient(ellipse 53% 55% at 31% 34%,#00e5ff42,transparent 94%)}
+:root[data-theme=neon] .product.selected{box-shadow:0 0 0 2px #00e5ff65,0 0 25px #00e5ff45}
+:root[data-theme=neon] .gold{box-shadow:0 0 21px #00e5ff49}
+
+/* Soft Lighting */
+:root[data-theme=soft]{
+  color-scheme:light;
+  --paper:#F7F1E8;
+  --panel:#F1E4D2;
+  --ink:#18243A;
+  --field:#fffaf3;
+  --cyan:#176B69;
+  --teal:#176B69;
+  --mint:#176B69;
+  --gold:#6e461f;
+  --muted:#485365;
+  --border:#9b8e7f;
+}
+:root[data-theme=soft] .top,:root[data-theme=soft] footer{background:var(--panel);color:var(--ink);border-color:#cfbea6}
+:root[data-theme=soft] nav a,:root[data-theme=soft] .language-switch button{color:var(--ink)}
+:root[data-theme=soft] nav a[aria-current],:root[data-theme=soft] nav a:hover,
+:root[data-theme=soft] .language-switch button[aria-pressed=true]{background:#d8e5dc;color:#125a58}
+:root[data-theme=soft] .brand-icon{color:white}
+:root[data-theme=soft] .language-switch{border-color:#a89a87;color:#615b54}
+:root[data-theme=soft] .language-switch button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--teal)}
+:root[data-theme=soft] .hero{
+  color:var(--ink);
+  background:radial-gradient(ellipse at var(--light-position) 38%,#f6d39a82,transparent 56%),
+    radial-gradient(ellipse at 62% 26%,#fffaf0,transparent 72%),var(--paper);
+}
+:root[data-theme=soft] .hero h1 em{color:#17615f}
+:root[data-theme=soft] .hero p,:root[data-theme=soft] .order-hero p{color:#354559}
+:root[data-theme=soft] .hero-art{border-color:#cfb594;box-shadow:0 12px 36px #69462129}
+:root[data-theme=soft] .hero-art::before{background:radial-gradient(ellipse 56% 55% at 43% 27%,#ffd49254,transparent 95%)}
+:root[data-theme=soft] .hero-art::after{box-shadow:inset 0 0 26px #4d352333}
+:root[data-theme=soft] .cover-panel{border-color:#d2b795;box-shadow:0 8px 24px #59402322}
+:root[data-theme=soft] .cover-panel span{color:#f6d39a}
+:root[data-theme=soft] .order-hero{
+  color:var(--ink);
+  background:radial-gradient(ellipse at 25% 30%,#f7dcb6,transparent 68%),var(--panel);
+  border-color:#cfbea6;
+  box-shadow:0 8px 18px #59402310;
+}
+:root[data-theme=soft] .product,:root[data-theme=soft] .paper{border-color:#cbb89f;box-shadow:0 8px 26px #5940231c}
+:root[data-theme=soft] .product-visual{background:radial-gradient(ellipse at center,#e1caa9,#d1bea7);border-color:#cbb89f}
+:root[data-theme=soft] .product.selected{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal),0 8px 24px #59402320}
+:root[data-theme=soft] .selection-mark{color:white;box-shadow:none}
+:root[data-theme=soft] .gold{color:white;border-color:#115956;box-shadow:0 5px 14px #176b692c}
+:root[data-theme=soft] .gold:hover{background:#105856}
+:root[data-theme=soft] .stepper button,:root[data-theme=soft] .outline{background:#e0ebe4;color:#174e4c}
+:root[data-theme=soft] .stepper button:hover,:root[data-theme=soft] .outline:hover{background:#cddfd7}
+:root[data-theme=soft] .payments label:has(:checked),:root[data-theme=soft] .transfer{background:#e2ebe4}
+:root[data-theme=soft] .required,:root[data-theme=soft] .error{color:#8c2534}
+:root[data-theme=soft] .error{background:#fce8e9}
+:root[data-theme=soft] .line,:root[data-theme=soft] .qty-row,:root[data-theme=soft] .total{border-color:#c5b39d}
